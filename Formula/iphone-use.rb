@@ -5,9 +5,9 @@ require "json"
 class IphoneUse < Formula
   desc "Eyes and hands for agents operating a real iPhone"
   homepage "https://github.com/HughLee824/iphone-use"
-  url "https://github.com/HughLee824/iphone-use/releases/download/v0.12.0/iphone-use-0.12.0-macos-arm64.tar.gz"
-  version "0.12.0"
-  sha256 "b94fea260d61bc03b124f2c4cd6a8e8bdb4affd2f94305d28ca51550b3991aa1"
+  url "https://github.com/HughLee824/iphone-use/releases/download/v0.12.1/iphone-use-0.12.1-macos-arm64.tar.gz"
+  version "0.12.1"
+  sha256 "7341aa16ccc99bc4aa093a804cccfaaba2db699d67dbc17edc95f1cbef1aa530"
   license "MIT"
 
   depends_on arch: :arm64
